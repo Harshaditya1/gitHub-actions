@@ -1,14 +1,17 @@
 name: Event Filters and Activity Types
 
 on: 
-    pull_request:
-        types:
-            - opened
-        branches:
-            -main
+    # pull_request:
+    #     types:
+    #         - opened
+    #         - synchronize
+    #     branches:
+    #         -main
+        workflow_dispatch:
 jobs:
     echo:
         runs-on: ubuntu-latest
         steps:
             # Testing pull_request event
             - run: echo "Running whenever a pr is opened and the main branch is main"
+            - run: echo "PR Trigger Test Successful"
