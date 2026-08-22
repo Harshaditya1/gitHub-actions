@@ -10,4 +10,5 @@ jobs:
     echo:
         runs-on: ubuntu-latest
         steps:
+            # Testing pull_request event
             - run: echo "Running whenever a pr is opened and the main branch is main"
