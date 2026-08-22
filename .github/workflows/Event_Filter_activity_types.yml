@@ -12,3 +12,4 @@ jobs:
         steps:
             # Testing pull_request event
             - run: echo "Running whenever a pr is opened and the main branch is main"
+            - run: echo "PR Trigger Test Successful"
